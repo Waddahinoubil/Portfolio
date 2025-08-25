@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css"
+      rel="stylesheet"
+    />
+
+    <title>
+      Nour El Houda Belkacemi - Ingénieur en Automatisation | Portfolio
+    </title>
+    <meta
+      name="description"
+      content="Portfolio professionnel de Nour El Houda Belkacemi, candidate à la profession d'ingénierie spécialisée en automatisation industrielle, instrumentation et contrôle au Québec."
+    />
+    <meta
+      name="keywords"
+      content="ingénieur automatisation, programmation PLC, DCS, automatisation industrielle, contrôle processus, Québec, Montréal, OIQ"
+    />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Nour El Houda Belkacemi - Ingénieur en Automatisation"
+    />
+    <meta
+      property="og:description"
+      content="Portfolio professionnel présentant l'expertise en automatisation industrielle et systèmes de contrôle."
+    />
+
+    <!-- Twitter -->
+    <meta
+      name="twitter:title"
+      content="Nour El Houda Belkacemi - Ingénieur en Automatisation"
+    />
+    <meta
+      name="twitter:description"
+      content="Portfolio professionnel présentant l'expertise en automatisation industrielle et systèmes de contrôle."
+    />
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css"
+      rel="stylesheet"
+    />
+
+    <style type="text/tailwindcss">
+      @layer theme {
+        :root {
+          --primary-color: #2563eb;
+          --secondary-color: #f1f5f9;
+          --accent-color: #0ea5e9;
+          --text-primary: #1e293b;
+          --text-secondary: #64748b;
+          --border-color: #e2e8f0;
+        }
+      }
+
+      @layer base {
+        body {
+          font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+          line-height: 1.6;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          color: var(--text-primary);
+        }
+
+        .smooth-scroll {
+          scroll-behavior: smooth;
+        }
+      }
+
+      @layer components {
+        .btn-primary {
+          @apply px-6 py-3 bg-[var(--primary-color)] text-white rounded-lg hover:bg-blue-700 transition-colors duration-200 font-medium;
+        }
+
+        .btn-secondary {
+          @apply px-6 py-3 border-2 border-[var(--primary-color)] text-[var(--primary-color)] rounded-lg hover:bg-[var(--primary-color)] hover:text-white transition-colors duration-200 font-medium;
+        }
+
+        .card {
+          @apply bg-white rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300 p-6;
+        }
+
+        .section-title {
+          @apply text-3xl font-bold text-[var(--text-primary)] mb-8 text-center;
+        }
+      }
+
+      @layer utilities {
+        .text-gradient {
+          background: linear-gradient(
+            135deg,
+            var(--primary-color),
+            var(--accent-color)
+          );
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          background-clip: text;
+        }
+      }
+    </style>
+  </head>
+  <body class="smooth-scroll">
+    <div id="root"></div>
+
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/Hero.js"></script>
+    <script type="text/babel" src="components/About.js"></script>
+    <script type="text/babel" src="components/Skills.js"></script>
+    <script type="text/babel" src="components/Experience.js"></script>
+    <script type="text/babel" src="components/Projects.js"></script>
+    <script type="text/babel" src="components/Contact.js"></script>
+    <script type="text/babel" src="app.js"></script>
+  </body>
+</html>
